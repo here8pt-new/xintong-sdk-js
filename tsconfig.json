@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",         /* 编译到现代 JavaScript */
+    "module": "commonjs",        /* 使用 Node.js 的模块系统 */
+    "lib": ["ES2020", "DOM"],   /* 包含 DOM 类型以备浏览器使用 */
+    "outDir": "./dist",          /* 编译后的 JS 文件放在 'dist' 目录 */
+    "rootDir": "./src",          /* 我们的 TS 源代码在 'src' 目录 */
+    "strict": true,              /* 启用所有严格类型检查 */
+    "esModuleInterop": true,     /* 允许 'import' 默认导出 */
+    "skipLibCheck": true,        /* 跳过对依赖库的类型检查 */
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"] // 只编译 'src' 目录下的文件
+}
